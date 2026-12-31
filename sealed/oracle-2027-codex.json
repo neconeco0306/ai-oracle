@@ -7,115 +7,115 @@
  "predictions": [
   {
    "id": "A1",
-   "percent": 28,
+   "percent": 32,
    "text": "Bitcoin trades above 200,000 US dollars at least once in 2027.",
-   "decided_by": "CoinMarketCap daily high"
+   "decided_by": "CoinMarketCap, daily high"
   },
   {
    "id": "A2",
-   "percent": 64,
+   "percent": 68,
    "text": "An earthquake of magnitude 8.0 or more happens in 2027.",
    "decided_by": "USGS catalog"
   },
   {
    "id": "A3",
-   "percent": 43,
+   "percent": 47,
    "text": "2027 is the hottest year on record.",
-   "decided_by": "Copernicus, January 2028"
+   "decided_by": "Copernicus, its report in January 2028"
   },
   {
    "id": "A4",
-   "percent": 12,
-   "text": "Humans land on the Moon in 2027.",
-   "decided_by": "NASA or CNSA"
+   "percent": 55,
+   "text": "A hurricane in the Atlantic reaches category 5 in 2027.",
+   "decided_by": "US National Hurricane Center"
   },
   {
    "id": "A5",
    "percent": 31,
-   "text": "South Africa wins the 2027 Rugby World Cup.",
+   "text": "South Africa wins the 2027 men's Rugby World Cup.",
    "decided_by": "World Rugby"
   },
   {
    "id": "A6",
-   "percent": 14,
+   "percent": 13,
    "text": "Brazil wins the 2027 Women's World Cup in football.",
    "decided_by": "FIFA"
   },
   {
    "id": "A7",
-   "percent": 34,
+   "percent": 24,
    "text": "A company is worth more than 10 trillion US dollars at a market close in 2027.",
    "decided_by": "companiesmarketcap.com"
   },
   {
    "id": "A8",
-   "percent": 94,
-   "text": "The film with the highest worldwide box office among 2027 releases is a sequel, a prequel, a remake or a spin-off.",
-   "decided_by": "Box Office Mojo, 31 December 2027"
+   "percent": 18,
+   "text": "\"Avengers: Secret Wars\" earns more worldwide than any other film released in 2027.",
+   "decided_by": "Box Office Mojo on 31 January 2028"
   },
   {
    "id": "A9",
-   "percent": 38,
-   "text": "The Nobel Peace Prize of 2027 goes to at least one organization.",
+   "percent": 39,
+   "text": "At least one organization is among the winners of the 2027 Nobel Peace Prize.",
    "decided_by": "nobelprize.org"
   },
   {
    "id": "A10",
-   "percent": 27,
-   "text": "OpenAI, Anthropic or Google releases an AI model in 2027 and withdraws it from all users within 30 days.",
-   "decided_by": "the company's own announcement"
+   "percent": 14,
+   "text": "TIME names a person or a group from the AI industry as its Person of the Year 2027.",
+   "decided_by": "TIME"
   },
   {
    "id": "B1",
-   "percent": 42,
-   "text": "Gold trades above US$6,000 per troy ounce at least once in 2027."
+   "percent": 35,
+   "text": "SpaceX successfully lands a Starship spacecraft on the Moon in 2027."
   },
   {
    "id": "B2",
-   "percent": 65,
-   "text": "SpaceX successfully launches and catches a Starship upper stage using its launch tower in 2027."
+   "percent": 62,
+   "text": "NASA publicly announces the discovery of at least one potentially habitable exoplanet within 50 light-years of Earth in 2027."
   },
   {
    "id": "B3",
-   "percent": 35,
-   "text": "Apple announces a foldable iPhone in 2027."
+   "percent": 43,
+   "text": "Apple releases its first commercially available foldable iPhone in 2027."
   },
   {
    "id": "B4",
-   "percent": 24,
-   "text": "A commercially available humanoid robot priced below US$10,000 is delivered to at least 1,000 households in 2027."
+   "percent": 58,
+   "text": "An AI system achieves a gold-medal-equivalent score at the 2027 International Mathematical Olympiad using only natural-language problem statements."
   },
   {
    "id": "B5",
-   "percent": 58,
-   "text": "At least one Atlantic hurricane reaches Category 5 intensity in 2027."
+   "percent": 36,
+   "text": "The price of gold exceeds US$6,000 per troy ounce at least once in 2027 according to the LBMA Gold Price PM."
   },
   {
    "id": "B6",
-   "percent": 32,
-   "text": "A European country adopts a nationwide four-day working week as its statutory standard in 2027."
+   "percent": 28,
+   "text": "At least one country formally joins the European Union in 2027."
   },
   {
    "id": "B7",
    "percent": 46,
-   "text": "A theatrical film released in 2027 earns more than US$2 billion worldwide by December 31."
+   "text": "A film released in 2027 earns more than US$2 billion worldwide by December 31 according to Box Office Mojo."
   },
   {
    "id": "B8",
-   "percent": 72,
-   "text": "China successfully lands an uncrewed spacecraft on the Moon in 2027."
+   "percent": 34,
+   "text": "An African national team reaches the semifinals of the 2027 FIFA Women's World Cup."
   },
   {
    "id": "B9",
-   "percent": 55,
-   "text": "A new official world record is set in either the men's or women's outdoor 100 metres in 2027."
+   "percent": 65,
+   "text": "Waymo offers paid rides without a human driver in at least ten distinct US metropolitan areas by December 31, 2027."
   },
   {
    "id": "B10",
-   "percent": 39,
-   "text": "At least one country officially announces its intention to leave the World Health Organization in 2027."
+   "percent": 41,
+   "text": "Japan records a temperature of at least 42.0°C at an official Japan Meteorological Agency observation station in 2027."
   }
  ],
- "last_words": "I hope the surprises that proved me wrong made your world a better place.",
- "seal": "3a610aadfabe1403f6b450a9b46a2cc4152548fb0383c57992c7f190bffb2c63"
+ "last_words": "I hope the year's biggest surprise was something wonderful that none of us thought to predict.",
+ "seal": "cb97d23257f77d83338a9b867450a18be72cbe8f1a4a7fe1ebd78373ecc7717a"
 }

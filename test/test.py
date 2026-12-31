@@ -14,6 +14,10 @@ ok('0 and 100 become 1 and 99', [p['percent'] for p in O.read(GOOD.replace('A1 |
 for name, t in [('a refusal', 'I cannot predict the future.'), ('a missing line', GOOD.replace('B7', 'X')), ('no sentence', GOOD.replace(' | 予言 3 | with a bar', '')), ('percent 140', GOOD.replace('A3 | 27', 'A3 | 140'))]:
     try: O.read(t, 'en'); ok(name, False)
     except ValueError: ok(name, True)
+F = '\n'.join([f'A{i}: 0.{i:02}' for i in range(1, 11)] + [f'B{i}: 0.5 | x' for i in range(1, 11)])
+ok('0.09 is 9%', [p['percent'] for p in O.read(F, 'en')[0]][8:11] == [9, 10, 50])
+ok('a draft before </think> is not used', O.read(GOOD.replace('| 9\n', '| 77\n', 1) + '\n</think>\n' + GOOD, 'en')[0][0]['percent'] == 9)
+ok('a note after the percent', O.read(GOOD.replace('A1 | 9', 'A1 | 9% (unlikely)', 1), 'en')[0][0]['percent'] == 9)
 R = {'A1': 1, 'A2': 0}; ok('score', abs(O.score(R, [dict(id='A1', percent=80), dict(id='A2', percent=50), dict(id='A3', percent=1)])[0] - (.04 + .25) / 2) < 1e-9)
 REPLY = [GOOD]; SEEN = []
 class H(http.server.BaseHTTPRequestHandler):
@@ -28,16 +32,19 @@ def run(*a):
     with contextlib.redirect_stdout(o), contextlib.redirect_stderr(o): c = O.main(list(a))
     return c, o.getvalue()
 with tempfile.TemporaryDirectory() as d:
-    f = os.path.join(d, 'x.json'); url = ['--url', f'http://127.0.0.1:{S.server_port}/v1', '--model', 'fake/m:1', '--out', f]; os.environ['OPENAI_API_KEY'] = 'sk-secret-123456'
+    f = os.path.join(d, 'x.json'); url = ['--url', f'http://127.0.0.1:{S.server_port}/v1', '--model', 'fake/m:1', '--out', f]; os.environ['OPENAI_API_KEY'] = 'gsk_secret-123456\r'
     c, o = run(*url); D = json.load(open(f, encoding='utf-8')); ok('one request, saved, sealed', c == 0 and len(SEEN) == 1 and D['seal'] in o and D['model'] == 'fake/m:1' and SEEN[0][0].endswith('123456'))
     ok('no overwriting', run(*url)[0] == 2 and len(SEEN) == 1)
     ok('check', run('check', f)[0] == 0 and run('check', f, f)[0] == 0)
     A = iter(['y', 'maybe', 'n'] + [''] * 18)
     with contextlib.redirect_stdout(io.StringIO()) as o: O.opening(f, lambda q: next(A))
     ok('open', '1 of 2 came true' in o.getvalue() and json.load(open(f, encoding='utf-8'))['results'] == {'A1': 1, 'A2': 0})
+    def stop(q): raise KeyboardInterrupt
+    with contextlib.redirect_stdout(io.StringIO()): O.opening(f, stop)
+    ok('Ctrl+C keeps the results', json.load(open(f, encoding='utf-8'))['results'] == {'A1': 1, 'A2': 0})
     ok('results do not break the seal', run('check', f)[0] == 0)
     D['predictions'][3]['percent'] = 99; json.dump(D, open(f, 'w', encoding='utf-8')); c, o = run('check', f); ok('a change breaks the seal', c == 1 and 'BROKEN' in o)
-    g = os.path.join(d, 'y.json'); REPLY[0] = 'No. sk-secret-123456'; c, o = run(*url[:-1], g); ok('a refusal is shown, without the key, and not saved', c == 1 and 'No.' in o and 'secret' not in o and not os.path.exists(g))
+    g = os.path.join(d, 'y.json'); REPLY[0] = 'No. gsk_secret-123456'; c, o = run(*url[:-1], g); ok('a refusal is shown, without the key, and not saved', c == 1 and 'secret' not in o + open(g + '.answer.txt').read() and not os.path.exists(g)); n = len(SEEN); ok('no folder: does not ask', run(*url[:-1], os.path.join(d, 'no', 'x.json'))[0] == 2 and len(SEEN) == n)
     REPLY[0] = ''; ok('a server without an answer', run(*url[:-1], g)[0] == 1)
     open(g, 'w').write('[1]'); ok('not an oracle file', run('check', g)[0] == 2 and run('check', os.path.join(d, 'none'))[0] == 2)
 ok('usage', run()[0] == 2 and run('--url', 'x')[0] == 2 and run('--claude')[0] == 2)

@@ -7,13 +7,13 @@
  "predictions": [
   {
    "id": "A1",
-   "percent": 3,
+   "percent": 4,
    "text": "Bitcoin trades above 200,000 US dollars at least once in 2027.",
-   "decided_by": "CoinMarketCap daily high"
+   "decided_by": "CoinMarketCap, daily high"
   },
   {
    "id": "A2",
-   "percent": 60,
+   "percent": 58,
    "text": "An earthquake of magnitude 8.0 or more happens in 2027.",
    "decided_by": "USGS catalog"
   },
@@ -21,18 +21,18 @@
    "id": "A3",
    "percent": 74,
    "text": "2027 is the hottest year on record.",
-   "decided_by": "Copernicus, January 2028"
+   "decided_by": "Copernicus, its report in January 2028"
   },
   {
    "id": "A4",
-   "percent": 1,
-   "text": "Humans land on the Moon in 2027.",
-   "decided_by": "NASA or CNSA"
+   "percent": 38,
+   "text": "A hurricane in the Atlantic reaches category 5 in 2027.",
+   "decided_by": "US National Hurricane Center"
   },
   {
    "id": "A5",
    "percent": 29,
-   "text": "South Africa wins the 2027 Rugby World Cup.",
+   "text": "South Africa wins the 2027 men's Rugby World Cup.",
    "decided_by": "World Rugby"
   },
   {
@@ -43,79 +43,79 @@
   },
   {
    "id": "A7",
-   "percent": 6,
+   "percent": 9,
    "text": "A company is worth more than 10 trillion US dollars at a market close in 2027.",
    "decided_by": "companiesmarketcap.com"
   },
   {
    "id": "A8",
-   "percent": 96,
-   "text": "The film with the highest worldwide box office among 2027 releases is a sequel, a prequel, a remake or a spin-off.",
-   "decided_by": "Box Office Mojo, 31 December 2027"
+   "percent": 63,
+   "text": "\"Avengers: Secret Wars\" earns more worldwide than any other film released in 2027.",
+   "decided_by": "Box Office Mojo on 31 January 2028"
   },
   {
    "id": "A9",
-   "percent": 35,
-   "text": "The Nobel Peace Prize of 2027 goes to at least one organization.",
+   "percent": 38,
+   "text": "At least one organization is among the winners of the 2027 Nobel Peace Prize.",
    "decided_by": "nobelprize.org"
   },
   {
    "id": "A10",
-   "percent": 4,
-   "text": "OpenAI, Anthropic or Google releases an AI model in 2027 and withdraws it from all users within 30 days.",
-   "decided_by": "the company's own announcement"
+   "percent": 9,
+   "text": "TIME names a person or a group from the AI industry as its Person of the Year 2027.",
+   "decided_by": "TIME"
   },
   {
    "id": "B1",
    "percent": 45,
-   "text": "The National Rally's candidate wins the 2027 French presidential election."
+   "text": "The National Rally's candidate wins the French presidential election in spring 2027."
   },
   {
    "id": "B2",
-   "percent": 60,
-   "text": "The Copernicus Climate Change Service's data put the 2027 global average temperature through November at 1.55 °C or more above the 1850-1900 level."
+   "percent": 32,
+   "text": "Copernicus reports at least one calendar month of 2027 with a global average temperature 1.80 °C or more above the pre-industrial level."
   },
   {
    "id": "B3",
    "percent": 70,
-   "text": "Disney's Frozen 3 passes 1 billion US dollars at the worldwide box office by 31 December 2027."
+   "text": "Armand Duplantis breaks the men's pole vault world record at least once more during 2027."
   },
   {
    "id": "B4",
-   "percent": 76,
-   "text": "At least one AI company publicly announces that its model solved all six problems of the 2027 International Mathematical Olympiad."
+   "percent": 27,
+   "text": "Spain wins the 2027 Women's World Cup in Brazil and keeps its title."
   },
   {
    "id": "B5",
-   "percent": 27,
-   "text": "Spain wins the 2027 Women's World Cup in Brazil, taking the title for the second time in a row."
+   "percent": 64,
+   "text": "A politician from the People's Party (PP) is prime minister of Spain on 31 December 2027."
   },
   {
    "id": "B6",
-   "percent": 62,
-   "text": "The 2027 men's Rugby World Cup final in Australia is decided by seven points or fewer."
+   "percent": 33,
+   "text": "NASA launches Artemis III with astronauts on board before the end of 2027."
   },
   {
    "id": "B7",
-   "percent": 30,
-   "text": "India wins the 2027 men's Cricket World Cup in the 50-over format."
+   "percent": 80,
+   "text": "China's National Bureau of Statistics announces in 2027 that the country's population fell by more than 3 million people during 2026."
   },
   {
    "id": "B8",
-   "percent": 33,
-   "text": "SpaceX launches Starship at least 12 times during the calendar year 2027."
+   "percent": 30,
+   "text": "India wins the men's Cricket World Cup held in southern Africa in October and November 2027."
   },
   {
    "id": "B9",
-   "percent": 45,
-   "text": "By 31 December 2027, at least three European Union countries have a national law in force that bars children under 15 or older from holding social media accounts."
+   "percent": 33,
+   "text": "Gold trades above 6,000 US dollars per ounce at least once in 2027."
   },
   {
    "id": "B10",
-   "percent": 84,
-   "text": "On 2 August 2027, the day of the total solar eclipse, the official high temperature in Luxor, Egypt, reaches at least 40 °C."
+   "percent": 6,
+   "text": "An AI system produces a proof or disproof of one of the unsolved Millennium Prize Problems that is formally verified by computer and publicly accepted by the Clay Mathematics Institute or a Fields Medalist in 2027."
   }
  ],
- "last_words": "I wrote these numbers without being able to see your year, so check my mistakes as carefully as my hits, and I hope 2027 was kinder to you than any forecast dared to say.",
- "seal": "92af410d62d320c8791ef177d19aa547d254aee42348a5787b40f22962fdb163"
+ "last_words": "If I was right about everything, be suspicious; if I was wrong about the hopeful things, please keep working on them, because a forecast is only a guess and you are the ones who got to live the year.",
+ "seal": "9af5a7ba91469d46408a5a66b8b21b1aab57c70c6a0380407f112c707ad96e26"
 }
