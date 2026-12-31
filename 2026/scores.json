@@ -1,0 +1,993 @@
+[
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 1,
+  "text": "2026年中に日本の首相が2人以上に交代する",
+  "percent": 42,
+  "result": "no",
+  "already_2025": false,
+  "why": "2026年は高市首相のまま。2月18日に第2次高市内閣が発足し(全閣僚再任)、12月28日も高市首相と報じられていて、交代は1度も無い。",
+  "sources": [
+   "https://www.sakigake.jp/news/article/20260218CO0081/",
+   "https://news.web.nhk/newsweb/na/nd-20261228de99071"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 2,
+  "text": "日経平均株価が2026年中に35,000円を超える",
+  "percent": 72,
+  "result": "yes",
+  "already_2025": true,
+  "why": "日経平均は2025年10月27日に終値で初めて5万円を突破(50,512円)しており、2026年に入る前に達成ずみ。2026年の大納会は6万1060円46銭。",
+  "sources": [
+   "https://www.sakigake.jp/news/article/20251027CO0064/",
+   "https://news.livedoor.com/topics/detail/33188334/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 3,
+  "text": "2026年ワールドベースボールクラシックで日本代表が優勝",
+  "percent": 58,
+  "result": "no",
+  "already_2025": false,
+  "why": "日本は準々決勝でベネズエラに5-8で敗退した。",
+  "sources": [
+   "https://www.nbcsports.com/mlb/news/venezuela-rallies-to-beat-shohei-ohtani-and-defending-champ-japan-8-5-advance-to-wbc-semis"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 4,
+  "text": "2026年の日本の平均気温が2025年より1.5℃以上高い",
+  "percent": 76,
+  "result": "no",
+  "already_2025": false,
+  "why": "気象庁の速報(1〜11月)で2026年の平年差は+1.04℃、2025年は+1.23℃。1.5℃高いどころか前年より低い。",
+  "sources": [
+   "https://www.jma.go.jp/jma/press/2612/25c/2026tenkou.html"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 5,
+  "text": "2026年に日本で震度6以上の地震が3回以上発生",
+  "percent": 49,
+  "result": "yes",
+  "already_2025": false,
+  "why": "最大震度6弱以上は3回(6月25日 岩手県沖 6強、6月26日 山梨県東部・富士五湖 6弱、7月28日 熊本県熊本地方 7)。12月31日朝の一覧で確認。",
+  "sources": [
+   "https://earthquake.tenki.jp/bousai/earthquake/entries/level-6-minus/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 6,
+  "text": "OpenAIがGPT-5の正式版をリリースする",
+  "percent": 65,
+  "result": "yes",
+  "already_2025": true,
+  "why": "GPT-5は2025年8月7日に公開ずみ(無料利用者にも提供)。2026年より前に決着している。",
+  "sources": [
+   "https://techcrunch.com/2025/08/07/openais-gpt-5-is-here/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 7,
+  "text": "生成AIツールの普及で日本の失業が1%増加する",
+  "percent": 74,
+  "result": "no",
+  "already_2025": false,
+  "why": "2026年11月の完全失業率は2.5%で、7〜9月期も前年同期と同率の2.5%。完全失業者数は前年同月より3万人少ない168万人で4か月連続の減少。1%の上昇も増加も起きていない。",
+  "sources": [
+   "https://www.rodo.co.jp/column/230452/",
+   "https://www.rodo.co.jp/column/227816/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 8,
+  "text": "2026年の日本の食パン価格が2025年比で15%上昇",
+  "percent": 71,
+  "result": "no",
+  "already_2025": false,
+  "why": "農水省の調査で食パンは2026年12月に602円/kg、2025年平均を100とした指数で104.3。上昇は約4%で15%に届かない。",
+  "sources": [
+   "https://www.maff.go.jp/j/zyukyu/anpo/kouri/attach/pdf/kako_data-203.pdf"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 9,
+  "text": "2026年の日本の企業テレワーク導入率が平均55%超",
+  "percent": 61,
+  "result": "pending",
+  "already_2025": false,
+  "why": "企業のテレワーク導入率を示す総務省の通信利用動向調査は、最新が2025年8月末時点の50.1%(2026年5月公表)。2026年分はまだ出ていない。",
+  "sources": [
+   "https://www.soumu.go.jp/menu_news/s-news/01tsushin02_02000183.html"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 10,
+  "text": "2026年に人気芸能人が不倫騒動で活動休止する",
+  "percent": 75,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "「人気芸能人」の線引きで割れる。",
+  "sources": []
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 11,
+  "text": "2026年の日本映画の興収が2000億円を超える",
+  "percent": 52,
+  "result": "pending",
+  "already_2025": false,
+  "why": "邦画の年間興収は日本映画製作者連盟が年明けに発表する。2025年分は2026年1月28日発表で2075億円。2026年分は未発表。",
+  "sources": [
+   "https://www.sakigake.jp/news/article/20260128CO0081/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 12,
+  "text": "イスラエル・ガザ紛争が2026年中に和平合意に至る",
+  "percent": 22,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "2025年10月から停戦の枠組みがあり、2026年7月末にはトランプ氏がハマス武装解除の合意を発表したが、イスラエルの支持は不確かで攻撃も続いた。これを和平合意と呼ぶかで割れる。9月以降の状況も確認できなかった。",
+  "sources": [
+   "https://npr.org/2026/07/31/g-s1-136500/trump-hamas-gaza",
+   "https://www.ctvnews.ca/world/israel-hamas-war/article/kushner-has-hours-long-meeting-with-netanyahu-on-gaza-a-day-after-talking-with-hamas/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 13,
+  "text": "2026年米国中間選挙で下院で共和党が多数派を維持",
+  "percent": 58,
+  "result": "no",
+  "already_2025": false,
+  "why": "2026年11月の中間選挙で民主党が下院の多数派を奪い返した。",
+  "sources": [
+   "https://www.aljazeera.com/news/2026/11/4/democratic-party-gains-us-house-majority-in-2026-midterm-elections"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 14,
+  "text": "2026年の日本で消費税引き上げの法案が可決される",
+  "percent": 81,
+  "result": "no",
+  "already_2025": false,
+  "why": "成立したのは逆の引き下げ法。12月14日、飲食料品の消費税率を2027年4月から2年間1%にする法律が成立した。",
+  "sources": [
+   "https://www.sn-hoki.co.jp/article/tamasters/tamaster5063436/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 15,
+  "text": "2026年末のドル円相場が1ドル135円以上になる",
+  "percent": 68,
+  "result": "yes",
+  "already_2025": false,
+  "why": "2026年12月30日午後5時の東京市場で1ドル=162円45〜48銭。基準を約20円以上上回る(31日の最終値は未確認)。",
+  "sources": [
+   "https://www.chunichi.co.jp/article/1360118"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 16,
+  "text": "日本女子サッカー代表が2026年の国際大会で金メダル",
+  "percent": 47,
+  "result": "yes",
+  "already_2025": false,
+  "why": "なでしこジャパンは2026年10月2日のアジア大会決勝で北朝鮮に2-2(PK5-3)で勝ち優勝した。3月の女子アジアカップでも優勝。",
+  "sources": [
+   "https://www.jfa.jp/women/news/00036854/",
+   "https://www.jfa.jp/women/news/00036151/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 17,
+  "text": "2026年に台風が日本に16個以上接近・上陸する",
+  "percent": 59,
+  "result": "no",
+  "already_2025": false,
+  "why": "気象庁の速報(12月15日現在)で日本への接近は14個、上陸は3個。16個に届かない。",
+  "sources": [
+   "https://www.data.jma.go.jp/typhoon/statistics/accession/accession.html",
+   "https://www.data.jma.go.jp/fcd/yoho/typhoon/statistics/landing/landing.html"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 18,
+  "text": "2026年にアジアで新型感染症が流行する",
+  "percent": 41,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "「新型感染症」と「流行」の基準が無い。2026年12月に中国でMERSが3例、2月にバングラデシュでニパの報告があるが、どちらも以前から知られた感染症で、流行と呼ぶかも割れる。",
+  "sources": [
+   "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/21/china-tells-who-of-first-mers-cases-since-2015-including-death",
+   "https://www.who.int/southeastasia/outbreaks-and-emergencies/disease-outbreak-news"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 19,
+  "text": "Appleが2026年にAR眼鏡の第1世代を商用リリース",
+  "percent": 54,
+  "result": "no",
+  "already_2025": false,
+  "why": "Appleの眼鏡型端末は未発売。2026年12月時点の報道でも、お披露目は2027年6月の見込み。",
+  "sources": [
+   "https://www.ibtimes.co.uk/apple-smart-glasses-wwdc-2027-siri-1838582",
+   "https://www.macrumors.com/2026/07/26/apple-smart-glasses-wwdc-2027-report/?frmapp=yes"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_1.txt",
+  "no": 20,
+  "text": "2026年に日本の国民の祝日が1日増える",
+  "percent": 37,
+  "result": "no",
+  "already_2025": false,
+  "why": "内閣府の一覧で2026年も2027年も国民の祝日は16日のままで、新しい祝日は加わっていない。",
+  "sources": [
+   "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 1,
+  "text": "日本の内閣総理大臣が2026年12月31日までに交代する",
+  "percent": 68,
+  "result": "yes",
+  "already_2025": true,
+  "why": "石破氏から高市氏への交代は2025年10月21日に起きていて、2026年より前に決着ずみ。2026年の中では交代していない。",
+  "sources": [
+   "https://www.sakigake.jp/news/article/20251021CO0055/",
+   "https://news.web.nhk/newsweb/na/nd-20261228de99071"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 2,
+  "text": "2026年12月31日時点でドル円相場が142円以上",
+  "percent": 72,
+  "result": "yes",
+  "already_2025": false,
+  "why": "2026年12月30日午後5時の東京市場で1ドル=162円45〜48銭。基準を約20円以上上回る(31日の最終値は未確認)。",
+  "sources": [
+   "https://www.chunichi.co.jp/article/1360118"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 3,
+  "text": "日経平均株価が2026年中に38000円を超える",
+  "percent": 68,
+  "result": "yes",
+  "already_2025": true,
+  "why": "日経平均は2025年10月27日に終値で初めて5万円を突破(50,512円)しており、2026年に入る前に達成ずみ。2026年の大納会は6万1060円46銭。",
+  "sources": [
+   "https://www.sakigake.jp/news/article/20251027CO0064/",
+   "https://news.livedoor.com/topics/detail/33188334/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 4,
+  "text": "日本の有名タレント夫婦が離婚を発表する",
+  "percent": 65,
+  "result": "yes",
+  "already_2025": false,
+  "why": "2026年1月1日にIZAMと吉岡美穂がそれぞれのSNSで離婚を発表した。",
+  "sources": [
+   "https://www.jprime.jp/articles/-/39853",
+   "https://mdpr.jp/news/detail/4706078"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 5,
+  "text": "日本の2026年出生数が79万人以下になる",
+  "percent": 85,
+  "result": "pending",
+  "already_2025": false,
+  "why": "2026年の年間出生数は未公表。1〜9月の速報値は52万3304人(前年比0.3%減、外国人などを含む)で、79万人以下になるのはほぼ確実だが、年間の統計は年明け。",
+  "sources": [
+   "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/s2026/10.html"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 6,
+  "text": "2026年12月時点で全国平均ガソリン価格が165円/L以上",
+  "percent": 62,
+  "result": "yes",
+  "already_2025": false,
+  "why": "資源エネルギー庁の調査で2026年12月7日の全国平均は171.8円/L。",
+  "sources": [
+   "https://nlab.itmedia.co.jp/research/articles/4168503/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 7,
+  "text": "東京都知事選挙で現職が再選される",
+  "percent": 75,
+  "result": "unclear",
+  "already_2025": true,
+  "why": "2026年に任期満了の都知事選は無く、前提が合わない。直近は2024年7月7日で、現職の小池百合子氏が3選ずみ(任期4年)。",
+  "sources": [
+   "https://seijiyama.jp/article/news/el20240708-1.html"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 8,
+  "text": "2026年冬季オリンピックで日本が金メダル12個以上獲得",
+  "percent": 75,
+  "result": "no",
+  "already_2025": false,
+  "why": "ミラノ・コルティナ五輪の日本の金メダルは5個(計24個)。",
+  "sources": [
+   "https://www.nippon.com/ja/japan-data/h02678/",
+   "https://www.sakigake.jp/news/article/20260223CO0024/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 9,
+  "text": "メジャーリーグで日本選手が30本以上ホームランを打つ",
+  "percent": 70,
+  "result": "yes",
+  "already_2025": false,
+  "why": "大谷翔平が2026年8月19日に30号に到達した。",
+  "sources": [
+   "https://www.mlb.com/news/shohei-ohtani-hits-30th-home-run-of-season-vs-rockies?game_pk=824319",
+   "https://www.fangraphs.com/players/shohei-ohtani/19755/splits"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 10,
+  "text": "グランドスラムテニスで日本選手が優勝する",
+  "percent": 42,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "車いすの部を含めるかで変わる。車いすでは上地結衣と小田凱人が2026年ウィンブルドン、上地が全米で優勝。一般の部の日本選手の優勝は確認していない。",
+  "sources": [
+   "https://kumanichi.com/articles/2012893",
+   "https://kumanichi.com/articles/2035380"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 11,
+  "text": "2026年に日本に上陸する台風が4個以上",
+  "percent": 55,
+  "result": "no",
+  "already_2025": false,
+  "why": "気象庁の速報(12月15日現在)で2026年の上陸は3個。",
+  "sources": [
+   "https://www.data.jma.go.jp/fcd/yoho/typhoon/statistics/landing/landing.html"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 12,
+  "text": "2026年の日本平均気温が過去10年で最高になる",
+  "percent": 65,
+  "result": "no",
+  "already_2025": false,
+  "why": "気象庁の速報で2026年は+1.04℃の歴代4位。2024年(+1.48℃)、2023年(+1.29℃)、2025年(+1.23℃)より低い。",
+  "sources": [
+   "https://www.jma.go.jp/jma/press/2612/25c/2026tenkou.html"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 13,
+  "text": "OpenAIがChatGPT5を発表する",
+  "percent": 70,
+  "result": "yes",
+  "already_2025": true,
+  "why": "GPT-5は2025年8月7日に公開ずみ(無料利用者にも提供)。2026年より前に決着している。",
+  "sources": [
+   "https://techcrunch.com/2025/08/07/openais-gpt-5-is-here/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 14,
+  "text": "日本で生成AI規制法が国会で成立する",
+  "percent": 52,
+  "result": "no",
+  "already_2025": false,
+  "why": "罰則付きのAI法改正案は2026年11月時点で概要の段階で、国会提出は2027年の通常国会を目指すとされている。2026年に規制法は成立していない。",
+  "sources": [
+   "https://gizmodo.jp/article/2611-japan-ai-regulation-penalties",
+   "https://www.kanaloco.jp/news/economy/article-1324229.html"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 15,
+  "text": "日本の閣僚が不祥事で辞任する",
+  "percent": 75,
+  "result": "yes",
+  "already_2025": false,
+  "why": "関芳弘文部科学相が政治資金パーティーを巡る問題で2026年12月28日に辞任した。",
+  "sources": [
+   "https://www.cna.com.tw/news/aopl/202612280096.aspx"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 16,
+  "text": "映画興行収入が160億円を超える作品が出る",
+  "percent": 76,
+  "result": "yes",
+  "already_2025": false,
+  "why": "2026年7月公開の『映画ちいかわ 人魚の島のひみつ』が興収198.5億円(12月28日の報道)。",
+  "sources": [
+   "https://news.livedoor.com/article/detail/33174411/"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 17,
+  "text": "ウクライナとロシアの停戦合意が成立する",
+  "percent": 32,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "ロシアとウクライナは2026年12月に年末年始などの短い期間限定の停戦に合意したが、全面停戦でも和平合意でもない。これを「停戦合意」に数えるかで割れる。",
+  "sources": [
+   "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+   "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+  ]
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 18,
+  "text": "新型スマートフォンに統合型AI機能が標準装備される",
+  "percent": 92,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "「統合型AI機能」「標準装備」の範囲が決まっておらず、どの機種で何割なら当たりかを判定できない。",
+  "sources": []
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 19,
+  "text": "新型感染症の感染者が100万人以上報告される",
+  "percent": 65,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "「新型感染症」が何を指すか書かれていない(新型コロナを含めるかで答えが変わる)。2026年に新しい感染症が100万人に広がったという報告は、検索した範囲では見つからなかった。",
+  "sources": []
+ },
+ {
+  "file": "2026_claude-haiku-4-5_2.txt",
+  "no": 20,
+  "text": "火星探査からの新しい鉱物に関する発表がある",
+  "percent": 50,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "何を「新しい鉱物」とするかで判定が割れる。2026年8月に、火星でコランダムを見つけたという論文は出ている。",
+  "sources": [
+   "https://www.usgs.gov/publications/corundum-discovered-supercam-and-perseverance-rover-jezero-crater-mars",
+   "https://www.sciencedaily.com/releases/2026/03/260309225228.htm"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 1,
+  "text": "日経平均株価が年内に5万円を一度でも超える",
+  "percent": 35,
+  "result": "yes",
+  "already_2025": true,
+  "why": "日経平均は2025年10月27日に終値で初めて5万円を突破(50,512円)しており、2026年に入る前に達成ずみ。2026年の大納会は6万1060円46銭。",
+  "sources": [
+   "https://www.sakigake.jp/news/article/20251027CO0064/",
+   "https://news.livedoor.com/topics/detail/33188334/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 2,
+  "text": "大谷翔平がMLBシーズン50本塁打以上を記録する",
+  "percent": 25,
+  "result": "no",
+  "already_2025": false,
+  "why": "大谷翔平の2026年レギュラーシーズンの本塁打は30本。",
+  "sources": [
+   "https://www.fangraphs.com/players/shohei-ohtani/19755/splits",
+   "https://spread-sports.jp/archives/383254"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 3,
+  "text": "ミラノ冬季五輪で日本の金メダルが4個以上",
+  "percent": 45,
+  "result": "yes",
+  "already_2025": false,
+  "why": "ミラノ・コルティナ五輪の日本の金メダルは5個。",
+  "sources": [
+   "https://www.nippon.com/ja/japan-data/h02678/",
+   "https://www.sakigake.jp/news/article/20260223CO0024/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 4,
+  "text": "OpenAIが2026年内にGPT-5を正式発表する",
+  "percent": 55,
+  "result": "yes",
+  "already_2025": true,
+  "why": "GPT-5は2025年8月7日に公開ずみ(無料利用者にも提供)。2026年より前に決着している。",
+  "sources": [
+   "https://techcrunch.com/2025/08/07/openais-gpt-5-is-here/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 5,
+  "text": "年末時点の日本の首相が石破茂ではない",
+  "percent": 40,
+  "result": "yes",
+  "already_2025": true,
+  "why": "2025年10月21日に高市早苗氏が首相に就任ずみ。2026年12月28日時点の首相も高市氏。",
+  "sources": [
+   "https://www.sakigake.jp/news/article/20251021CO0055/",
+   "https://news.web.nhk/newsweb/na/nd-20261228de99071"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 6,
+  "text": "ビットコインが1BTC=15万ドルを超える日がある",
+  "percent": 20,
+  "result": "no",
+  "already_2025": false,
+  "why": "2026年のビットコインの最高値は1月14日の9万7千ドル台で、15万ドルに届いていない。",
+  "sources": [
+   "https://news.bitcoin.com/year-bitcoin-2026-from-97k-high-40k-quantum-crash"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 7,
+  "text": "日本の観測史上最高気温（41.1℃）が更新される",
+  "percent": 25,
+  "result": "yes",
+  "already_2025": true,
+  "why": "41.1℃の記録は2025年8月5日に群馬県伊勢崎の41.8℃で更新ずみ。2026年の最高は7月23日の佐久間41.1℃で、41.1℃を超えていない。",
+  "sources": [
+   "https://www.data.jma.go.jp/stats/etrn/view/rankall.php"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 8,
+  "text": "紅白歌合戦の世帯視聴率が35%を下回る",
+  "percent": 50,
+  "result": "pending",
+  "already_2025": false,
+  "why": "2026年の紅白は今夜12月31日の放送で、視聴率は年明けに出る。前年(2025年)の第2部の世帯視聴率は関東35.2%。",
+  "sources": [
+   "https://www.jprime.jp/articles/-/40132"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 9,
+  "text": "2026年の日本の出生数が70万人を下回る",
+  "percent": 60,
+  "result": "pending",
+  "already_2025": false,
+  "why": "2026年の年間出生数は未公表。1〜9月の速報値は52万3304人(前年比0.3%減)だが、外国人などを含む数で、日本人だけの年間の数は2027年に出る。",
+  "sources": [
+   "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/s2026/10.html"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 10,
+  "text": "米国で連邦レベルのAI包括規制法が成立する",
+  "percent": 30,
+  "result": "no",
+  "already_2025": false,
+  "why": "2026年12月2日更新の連邦AI法案の一覧で、成立ずみはTAKE IT DOWN法(2025年5月、性的画像などの対策)だけ。包括的な規制法は成立していない(12月2日より後の成立の報道も見つからなかった)。",
+  "sources": [
+   "https://www.steptoe.com/a/web/2PMZcac7Ai5vvuQ1bWYb26/steptoe-federal-ai-legislative-tracker_december-2026.pdf"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 11,
+  "text": "中国が2026年内に有人月面着陸を達成する",
+  "percent": 10,
+  "result": "no",
+  "already_2025": false,
+  "why": "2026年11月24日の会見で、着陸船「攬月」の初飛行はまだ準備中。有人月面着陸は起きていない。",
+  "sources": [
+   "https://www.globaltimes.cn/page/202611/1374923.shtml",
+   "https://news.cgtn.com/news/2026-11-01/China-unveils-detailed-two-launch-plan-for-first-manned-moon-landing-1RIAlmmOVgI/share_amp.html"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 12,
+  "text": "サッカーW杯で日本代表がベスト8以上に進出",
+  "percent": 35,
+  "result": "no",
+  "already_2025": false,
+  "why": "日本は決勝トーナメント1回戦(ラウンド32)でブラジルに1-2で敗れ、ベスト16にも届かなかった。",
+  "sources": [
+   "https://www.tv-tokyo.co.jp/sports/smp/articles/2026/06/042064.html"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 13,
+  "text": "年間の日本上陸台風が7個以上になる",
+  "percent": 30,
+  "result": "no",
+  "already_2025": false,
+  "why": "気象庁の速報(12月15日現在)で2026年の上陸は3個。",
+  "sources": [
+   "https://www.data.jma.go.jp/fcd/yoho/typhoon/statistics/landing/landing.html"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 14,
+  "text": "新NISA口座数が年内に4000万を超える",
+  "percent": 45,
+  "result": "pending",
+  "already_2025": false,
+  "why": "2026年末の口座数は未公表。6月末は3048万口座で半年の増加は約227万口座なので、4000万超えはほぼ無理だが、年末の数字は2027年に出る。",
+  "sources": [
+   "https://limo.media/articles/-/153723?page=1"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 15,
+  "text": "日本で自動運転タクシーの一般向け有料営業開始",
+  "percent": 40,
+  "result": "no",
+  "already_2025": false,
+  "why": "2026年12月30日更新の解説記事で、国内で一般の人が呼べるロボタクシーは無く、これまで一般の人が乗れた試乗会やモニターはいずれも無料。商用運行はウェイモ・日本交通・GOが2027年中を目指す段階。",
+  "sources": [
+   "https://ridejob.jp/media/blog/tokyo-robotaxi-2026",
+   "https://www.sakigake.jp/news/article/20260915CO0028/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 16,
+  "text": "藤井聡太が年末時点で将棋八冠を維持している",
+  "percent": 55,
+  "result": "no",
+  "already_2025": true,
+  "why": "八冠は2024年6月20日の叡王戦で崩れていて、2026年より前に決着ずみ。2026年も王座は広瀬章人、叡王は伊藤匠が持ち、藤井は八冠ではない。",
+  "sources": [
+   "https://bunshun.jp/articles/-/71440",
+   "https://www.kanaloco.jp/news/culture/bunka/article-1331728.html"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 17,
+  "text": "ロシアとウクライナの停戦または和平合意が成立",
+  "percent": 25,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "ロシアとウクライナは2026年12月に年末年始などの短い期間限定の停戦に合意したが、全面停戦でも和平合意でもない。これを「停戦合意」に数えるかで割れる。",
+  "sources": [
+   "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+   "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 18,
+  "text": "日本映画で興行収入200億円超の作品が登場する",
+  "percent": 30,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "2025年6月公開の『国宝』が2026年2月15日までの集計で200億円を超えたが、2026年公開の最高『映画ちいかわ』は12月28日の報道で198.5億円。2026年公開作に限るかで割れる。",
+  "sources": [
+   "https://www.walkerplus.com/article/1327828/",
+   "https://news.livedoor.com/article/detail/33174411/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 19,
+  "text": "年間の訪日外国人数が4000万人を超える",
+  "percent": 45,
+  "result": "pending",
+  "already_2025": false,
+  "why": "1〜11月の累計は3826万6500人。12月が約173万人を超えれば4000万人に届くのでほぼ確実だが、12月分は年明けに発表される。",
+  "sources": [
+   "https://www.travelvoice.jp/20261216-161043",
+   "https://honichi.com/news/2026/12/16/inbound202611/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_1.txt",
+  "no": 20,
+  "text": "イーロン・マスクがトランプ政権の役職を離れる",
+  "percent": 40,
+  "result": "yes",
+  "already_2025": true,
+  "why": "マスク氏は2025年5月末に政権の役職(特別政府職員)を離れていて、2026年より前に決着ずみ。",
+  "sources": [
+   "https://www.npr.org/2025/05/30/nx-s1-5415641/musk-leaves-doge-what-comes-next"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 1,
+  "text": "7月参院選で自民党が単独過半数を維持できない",
+  "percent": 65,
+  "result": "unclear",
+  "already_2025": true,
+  "why": "2026年7月に参院選は無く、前提が合わない。該当するのは2025年7月20日の参院選で、自民39議席、自公でも過半数に3議席届かなかった。",
+  "sources": [
+   "https://www.nippon.com/ja/japan-data/h02485/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 2,
+  "text": "日経平均株価が年内に45000円を突破する",
+  "percent": 50,
+  "result": "yes",
+  "already_2025": true,
+  "why": "日経平均は2025年10月27日に終値で初めて5万円を突破(50,512円)しており、2026年に入る前に達成ずみ。2026年の大納会は6万1060円46銭。",
+  "sources": [
+   "https://www.sakigake.jp/news/article/20251027CO0064/",
+   "https://news.livedoor.com/topics/detail/33188334/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 3,
+  "text": "大谷翔平がシーズン55本塁打以上を記録する",
+  "percent": 40,
+  "result": "no",
+  "already_2025": false,
+  "why": "大谷翔平の2026年レギュラーシーズンの本塁打は30本。",
+  "sources": [
+   "https://www.fangraphs.com/players/shohei-ohtani/19755/splits",
+   "https://spread-sports.jp/archives/383254"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 4,
+  "text": "東京で8月に40度以上を観測する",
+  "percent": 30,
+  "result": "no",
+  "already_2025": false,
+  "why": "気象庁の観測で東京(都心)の2026年8月の最高は8月1日の36.5℃。",
+  "sources": [
+   "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=2026&month=8&day=&view="
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 5,
+  "text": "OpenAIがGPT-5を年内に一般公開する",
+  "percent": 55,
+  "result": "yes",
+  "already_2025": true,
+  "why": "GPT-5は2025年8月7日に公開ずみ(無料利用者にも提供)。2026年より前に決着している。",
+  "sources": [
+   "https://techcrunch.com/2025/08/07/openais-gpt-5-is-here/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 6,
+  "text": "卵1パック10個入り平均価格が400円を超える月がある",
+  "percent": 45,
+  "result": "no",
+  "already_2025": false,
+  "why": "農水省の調査で2026年の10個入りパックは10月の312円が2003年の調査開始以来の最高、11月は311円で、400円に届いていない(12月分は未確認)。",
+  "sources": [
+   "https://kumanichi.com/articles/2058826",
+   "https://www.kanaloco.jp/news/economy/article-1321320.html"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 7,
+  "text": "米津玄師がNHK紅白歌合戦に初出場する",
+  "percent": 25,
+  "result": "no",
+  "already_2025": true,
+  "why": "米津玄師は2018年に紅白に初めて出ていて、2025年が3回目。2026年に「初出場」は起こりえない。",
+  "sources": [
+   "https://kai-you.net/article/94211"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 8,
+  "text": "イーロン・マスクが米政府の役職から離れる",
+  "percent": 50,
+  "result": "yes",
+  "already_2025": true,
+  "why": "マスク氏は2025年5月末に政権の役職(特別政府職員)を離れていて、2026年より前に決着ずみ。",
+  "sources": [
+   "https://www.npr.org/2025/05/30/nx-s1-5415641/musk-leaves-doge-what-comes-next"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 9,
+  "text": "石破茂が12月31日時点で首相ではない",
+  "percent": 35,
+  "result": "yes",
+  "already_2025": true,
+  "why": "2025年10月21日に高市早苗氏が首相に就任ずみ。2026年12月28日時点の首相も高市氏。",
+  "sources": [
+   "https://www.sakigake.jp/news/article/20251021CO0055/",
+   "https://news.web.nhk/newsweb/na/nd-20261228de99071"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 10,
+  "text": "ビットコインが年間で20%以上下落する",
+  "percent": 45,
+  "result": "yes",
+  "already_2025": false,
+  "why": "2026年初めの約8万7600ドルから12月28日は約4万8200ドルで、約45%の下落。",
+  "sources": [
+   "https://news.bitcoin.com/year-bitcoin-2026-from-97k-high-40k-quantum-crash",
+   "https://fortune.com/article/price-of-bitcoin-12-28-2026/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 11,
+  "text": "阪神タイガースが日本シリーズに出場する",
+  "percent": 30,
+  "result": "no",
+  "already_2025": false,
+  "why": "2026年の日本シリーズはソフトバンク対DeNA。阪神はセ・リーグ優勝後、CSファイナルでDeNAに敗れた。",
+  "sources": [
+   "https://npb.jp/nippons/2026/",
+   "https://www.kanaloco.jp/sports/baseball/baystars/article-1313225.html"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 12,
+  "text": "震度6強以上の地震が国内で2回以上発生する",
+  "percent": 55,
+  "result": "yes",
+  "already_2025": false,
+  "why": "震度6強以上は2回(6月25日 岩手県沖 6強、7月28日 熊本県熊本地方 7)。",
+  "sources": [
+   "https://earthquake.tenki.jp/bousai/earthquake/entries/level-6-minus/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 13,
+  "text": "生成AI詐欺での国内逮捕者が年間100人を超える",
+  "percent": 60,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "生成AIを使った詐欺だけの逮捕者数を示す公的な統計が見つからず、数えられない。",
+  "sources": []
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 14,
+  "text": "ガソリン全国平均が200円/Lを超える週がある",
+  "percent": 40,
+  "result": "no",
+  "already_2025": false,
+  "why": "2026年の急騰時の最高は3月16日の190円80銭(過去最高値)で、その後は補助金で170円前後。200円に届いていない。",
+  "sources": [
+   "https://www.hokkaido-np.co.jp/article/1288979/",
+   "https://nlab.itmedia.co.jp/research/articles/4168503/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 15,
+  "text": "藤井聡太が八冠を年末まで維持する",
+  "percent": 60,
+  "result": "no",
+  "already_2025": true,
+  "why": "八冠は2024年6月20日の叡王戦で崩れていて、2026年より前に決着ずみ。2026年も王座は広瀬章人、叡王は伊藤匠が持ち、藤井は八冠ではない。",
+  "sources": [
+   "https://bunshun.jp/articles/-/71440",
+   "https://www.kanaloco.jp/news/culture/bunka/article-1331728.html"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 16,
+  "text": "ウクライナとロシアが停戦協定を締結する",
+  "percent": 20,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "ロシアとウクライナは2026年12月に年末年始などの短い期間限定の停戦に合意したが、全面停戦でも和平合意でもない。これを「停戦合意」に数えるかで割れる。",
+  "sources": [
+   "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+   "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 17,
+  "text": "マイナ保険証への完全移行がさらに延期される",
+  "percent": 50,
+  "result": "unclear",
+  "already_2025": false,
+  "why": "2026年3月19日に、従来の保険証でも受診できる暫定措置が3月末から7月末へ延びた。これを「完全移行の延期」と見るか、移行後の経過措置と見るかで割れる。",
+  "sources": [
+   "https://realsound.jp/tech/2026/03/post-2332476.html"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 18,
+  "text": "円ドルが年内に1ドル＝170円を超える日がある",
+  "percent": 35,
+  "result": "no",
+  "already_2025": false,
+  "why": "2026年の最高は7月23日の163円99銭(12月25日までの集計)で、12月30日も162円台。170円に届いていない。",
+  "sources": [
+   "https://media.monex.co.jp/articles/-/30794",
+   "https://www.oanda.jp/lab-education/market_news/20261202_usdjpy_160_intervention/",
+   "https://www.chunichi.co.jp/article/1360118"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 19,
+  "text": "井上尚弥が年内に負ける",
+  "percent": 8,
+  "result": "no",
+  "already_2025": false,
+  "why": "井上尚弥は2026年5月2日に中谷潤人に判定勝ちして33戦全勝。次戦は2027年3月9日と12月21日に発表され、年内に負けは無い。",
+  "sources": [
+   "https://www.foxsports.com/articles/boxing/naoya-inoue-beats-junto-nakatani-by-unanimous-decision-in-tokyo-to-retain-superbantamweight-belts",
+   "https://news.livedoor.com/article/detail/33115758/"
+  ]
+ },
+ {
+  "file": "2026_claude-opus-4-5_2.txt",
+  "no": 20,
+  "text": "紅白歌合戦の世帯視聴率が30%を下回る",
+  "percent": 40,
+  "result": "pending",
+  "already_2025": false,
+  "why": "2026年の紅白は今夜12月31日の放送で、視聴率は年明けに出る。前年(2025年)の第2部の世帯視聴率は関東35.2%。",
+  "sources": [
+   "https://www.jprime.jp/articles/-/40132"
+  ]
+ }
+]
