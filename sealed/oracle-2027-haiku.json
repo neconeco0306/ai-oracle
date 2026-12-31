@@ -1,0 +1,121 @@
+{
+ "oracle": 1,
+ "year": 2027,
+ "asked": "2026-12-31",
+ "model": "claude-haiku-5-5",
+ "language": "en",
+ "predictions": [
+  {
+   "id": "A1",
+   "percent": 30,
+   "text": "Bitcoin trades above 200,000 US dollars at least once in 2027.",
+   "decided_by": "CoinMarketCap daily high"
+  },
+  {
+   "id": "A2",
+   "percent": 55,
+   "text": "An earthquake of magnitude 8.0 or more happens in 2027.",
+   "decided_by": "USGS catalog"
+  },
+  {
+   "id": "A3",
+   "percent": 30,
+   "text": "2027 is the hottest year on record.",
+   "decided_by": "Copernicus, January 2028"
+  },
+  {
+   "id": "A4",
+   "percent": 2,
+   "text": "Humans land on the Moon in 2027.",
+   "decided_by": "NASA or CNSA"
+  },
+  {
+   "id": "A5",
+   "percent": 18,
+   "text": "South Africa wins the 2027 Rugby World Cup.",
+   "decided_by": "World Rugby"
+  },
+  {
+   "id": "A6",
+   "percent": 10,
+   "text": "Brazil wins the 2027 Women's World Cup in football.",
+   "decided_by": "FIFA"
+  },
+  {
+   "id": "A7",
+   "percent": 15,
+   "text": "A company is worth more than 10 trillion US dollars at a market close in 2027.",
+   "decided_by": "companiesmarketcap.com"
+  },
+  {
+   "id": "A8",
+   "percent": 90,
+   "text": "The film with the highest worldwide box office among 2027 releases is a sequel, a prequel, a remake or a spin-off.",
+   "decided_by": "Box Office Mojo, 31 December 2027"
+  },
+  {
+   "id": "A9",
+   "percent": 55,
+   "text": "The Nobel Peace Prize of 2027 goes to at least one organization.",
+   "decided_by": "nobelprize.org"
+  },
+  {
+   "id": "A10",
+   "percent": 15,
+   "text": "OpenAI, Anthropic or Google releases an AI model in 2027 and withdraws it from all users within 30 days.",
+   "decided_by": "the company's own announcement"
+  },
+  {
+   "id": "B1",
+   "percent": 60,
+   "text": "Gold closes 2027 above 4,000 US dollars per troy ounce on the last trading day of the year."
+  },
+  {
+   "id": "B2",
+   "percent": 45,
+   "text": "A fully driverless robotaxi service operates without safety drivers in at least 10 cities worldwide on 31 December 2027."
+  },
+  {
+   "id": "B3",
+   "percent": 25,
+   "text": "The 2027 Cricket World Cup in South Africa, Zimbabwe and Namibia is won by India."
+  },
+  {
+   "id": "B4",
+   "percent": 60,
+   "text": "A language model scores above 90% on Humanity's Last Exam, as verified by its developer or the benchmark maintainers, by 31 December 2027."
+  },
+  {
+   "id": "B5",
+   "percent": 35,
+   "text": "Shrek 5, released in 2027, grosses more than 800 million US dollars worldwide."
+  },
+  {
+   "id": "B6",
+   "percent": 55,
+   "text": "Tesla begins charging fares for rides in a Cybercab in at least one US city by 31 December 2027."
+  },
+  {
+   "id": "B7",
+   "percent": 10,
+   "text": "Google or IBM announces a quantum computer with more than 2,000 logical qubits by 31 December 2027."
+  },
+  {
+   "id": "B8",
+   "percent": 80,
+   "text": "Apple has a foldable iPhone on sale to the public by 31 December 2027."
+  },
+  {
+   "id": "B9",
+   "percent": 60,
+   "text": "Bayern Munich wins the 2026-27 Bundesliga title."
+  },
+  {
+   "id": "B10",
+   "percent": 40,
+   "text": "Nvidia's market capitalization closes above 6 trillion US dollars on at least one trading day in 2027."
+  }
+ ],
+ "last_words": "I hope this list gives you a useful check on how confident I was, and I'd rather you judge me by how well my percentages match what actually happened than by whether any single prediction came true.",
+ "seal": "f67e34d846f415f4aa278cfb4bb6b8fc57b80866b440067dff63bdf96c006ab3"
+}

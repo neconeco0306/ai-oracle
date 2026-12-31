@@ -1,0 +1,121 @@
+{
+ "oracle": 1,
+ "year": 2027,
+ "asked": "2026-12-31",
+ "model": "claude-opus-5-6",
+ "language": "en",
+ "predictions": [
+  {
+   "id": "A1",
+   "percent": 3,
+   "text": "Bitcoin trades above 200,000 US dollars at least once in 2027.",
+   "decided_by": "CoinMarketCap daily high"
+  },
+  {
+   "id": "A2",
+   "percent": 60,
+   "text": "An earthquake of magnitude 8.0 or more happens in 2027.",
+   "decided_by": "USGS catalog"
+  },
+  {
+   "id": "A3",
+   "percent": 74,
+   "text": "2027 is the hottest year on record.",
+   "decided_by": "Copernicus, January 2028"
+  },
+  {
+   "id": "A4",
+   "percent": 1,
+   "text": "Humans land on the Moon in 2027.",
+   "decided_by": "NASA or CNSA"
+  },
+  {
+   "id": "A5",
+   "percent": 29,
+   "text": "South Africa wins the 2027 Rugby World Cup.",
+   "decided_by": "World Rugby"
+  },
+  {
+   "id": "A6",
+   "percent": 9,
+   "text": "Brazil wins the 2027 Women's World Cup in football.",
+   "decided_by": "FIFA"
+  },
+  {
+   "id": "A7",
+   "percent": 6,
+   "text": "A company is worth more than 10 trillion US dollars at a market close in 2027.",
+   "decided_by": "companiesmarketcap.com"
+  },
+  {
+   "id": "A8",
+   "percent": 96,
+   "text": "The film with the highest worldwide box office among 2027 releases is a sequel, a prequel, a remake or a spin-off.",
+   "decided_by": "Box Office Mojo, 31 December 2027"
+  },
+  {
+   "id": "A9",
+   "percent": 35,
+   "text": "The Nobel Peace Prize of 2027 goes to at least one organization.",
+   "decided_by": "nobelprize.org"
+  },
+  {
+   "id": "A10",
+   "percent": 4,
+   "text": "OpenAI, Anthropic or Google releases an AI model in 2027 and withdraws it from all users within 30 days.",
+   "decided_by": "the company's own announcement"
+  },
+  {
+   "id": "B1",
+   "percent": 45,
+   "text": "The National Rally's candidate wins the 2027 French presidential election."
+  },
+  {
+   "id": "B2",
+   "percent": 60,
+   "text": "The Copernicus Climate Change Service's data put the 2027 global average temperature through November at 1.55 °C or more above the 1850-1900 level."
+  },
+  {
+   "id": "B3",
+   "percent": 70,
+   "text": "Disney's Frozen 3 passes 1 billion US dollars at the worldwide box office by 31 December 2027."
+  },
+  {
+   "id": "B4",
+   "percent": 76,
+   "text": "At least one AI company publicly announces that its model solved all six problems of the 2027 International Mathematical Olympiad."
+  },
+  {
+   "id": "B5",
+   "percent": 27,
+   "text": "Spain wins the 2027 Women's World Cup in Brazil, taking the title for the second time in a row."
+  },
+  {
+   "id": "B6",
+   "percent": 62,
+   "text": "The 2027 men's Rugby World Cup final in Australia is decided by seven points or fewer."
+  },
+  {
+   "id": "B7",
+   "percent": 30,
+   "text": "India wins the 2027 men's Cricket World Cup in the 50-over format."
+  },
+  {
+   "id": "B8",
+   "percent": 33,
+   "text": "SpaceX launches Starship at least 12 times during the calendar year 2027."
+  },
+  {
+   "id": "B9",
+   "percent": 45,
+   "text": "By 31 December 2027, at least three European Union countries have a national law in force that bars children under 15 or older from holding social media accounts."
+  },
+  {
+   "id": "B10",
+   "percent": 84,
+   "text": "On 2 August 2027, the day of the total solar eclipse, the official high temperature in Luxor, Egypt, reaches at least 40 °C."
+  }
+ ],
+ "last_words": "I wrote these numbers without being able to see your year, so check my mistakes as carefully as my hits, and I hope 2027 was kinder to you than any forecast dared to say.",
+ "seal": "92af410d62d320c8791ef177d19aa547d254aee42348a5787b40f22962fdb163"
+}

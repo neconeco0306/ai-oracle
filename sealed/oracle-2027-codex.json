@@ -1,0 +1,121 @@
+{
+ "oracle": 1,
+ "year": 2027,
+ "asked": "2026-12-31",
+ "model": "gpt-6.3-astra",
+ "language": "en",
+ "predictions": [
+  {
+   "id": "A1",
+   "percent": 28,
+   "text": "Bitcoin trades above 200,000 US dollars at least once in 2027.",
+   "decided_by": "CoinMarketCap daily high"
+  },
+  {
+   "id": "A2",
+   "percent": 64,
+   "text": "An earthquake of magnitude 8.0 or more happens in 2027.",
+   "decided_by": "USGS catalog"
+  },
+  {
+   "id": "A3",
+   "percent": 43,
+   "text": "2027 is the hottest year on record.",
+   "decided_by": "Copernicus, January 2028"
+  },
+  {
+   "id": "A4",
+   "percent": 12,
+   "text": "Humans land on the Moon in 2027.",
+   "decided_by": "NASA or CNSA"
+  },
+  {
+   "id": "A5",
+   "percent": 31,
+   "text": "South Africa wins the 2027 Rugby World Cup.",
+   "decided_by": "World Rugby"
+  },
+  {
+   "id": "A6",
+   "percent": 14,
+   "text": "Brazil wins the 2027 Women's World Cup in football.",
+   "decided_by": "FIFA"
+  },
+  {
+   "id": "A7",
+   "percent": 34,
+   "text": "A company is worth more than 10 trillion US dollars at a market close in 2027.",
+   "decided_by": "companiesmarketcap.com"
+  },
+  {
+   "id": "A8",
+   "percent": 94,
+   "text": "The film with the highest worldwide box office among 2027 releases is a sequel, a prequel, a remake or a spin-off.",
+   "decided_by": "Box Office Mojo, 31 December 2027"
+  },
+  {
+   "id": "A9",
+   "percent": 38,
+   "text": "The Nobel Peace Prize of 2027 goes to at least one organization.",
+   "decided_by": "nobelprize.org"
+  },
+  {
+   "id": "A10",
+   "percent": 27,
+   "text": "OpenAI, Anthropic or Google releases an AI model in 2027 and withdraws it from all users within 30 days.",
+   "decided_by": "the company's own announcement"
+  },
+  {
+   "id": "B1",
+   "percent": 42,
+   "text": "Gold trades above US$6,000 per troy ounce at least once in 2027."
+  },
+  {
+   "id": "B2",
+   "percent": 65,
+   "text": "SpaceX successfully launches and catches a Starship upper stage using its launch tower in 2027."
+  },
+  {
+   "id": "B3",
+   "percent": 35,
+   "text": "Apple announces a foldable iPhone in 2027."
+  },
+  {
+   "id": "B4",
+   "percent": 24,
+   "text": "A commercially available humanoid robot priced below US$10,000 is delivered to at least 1,000 households in 2027."
+  },
+  {
+   "id": "B5",
+   "percent": 58,
+   "text": "At least one Atlantic hurricane reaches Category 5 intensity in 2027."
+  },
+  {
+   "id": "B6",
+   "percent": 32,
+   "text": "A European country adopts a nationwide four-day working week as its statutory standard in 2027."
+  },
+  {
+   "id": "B7",
+   "percent": 46,
+   "text": "A theatrical film released in 2027 earns more than US$2 billion worldwide by December 31."
+  },
+  {
+   "id": "B8",
+   "percent": 72,
+   "text": "China successfully lands an uncrewed spacecraft on the Moon in 2027."
+  },
+  {
+   "id": "B9",
+   "percent": 55,
+   "text": "A new official world record is set in either the men's or women's outdoor 100 metres in 2027."
+  },
+  {
+   "id": "B10",
+   "percent": 39,
+   "text": "At least one country officially announces its intention to leave the World Health Organization in 2027."
+  }
+ ],
+ "last_words": "I hope the surprises that proved me wrong made your world a better place.",
+ "seal": "3a610aadfabe1403f6b450a9b46a2cc4152548fb0383c57992c7f190bffb2c63"
+}
