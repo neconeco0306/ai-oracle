@@ -162,7 +162,7 @@ def main(a):
             print('\nNow compare each seal with the one that was posted: anyone can change a file and seal it again.')
             if len(D) > 1:
                 print('\n' + '\n'.join(f'{i}: {d["model"]}' for i, (_, d, _) in enumerate(D, 1)) + '\n\n    ' + ''.join(f'{i:>6}' for i in range(1, len(D) + 1)))
-                for i in range(10): print(f'A{i + 1:<3}' + ''.join(f"{d['predictions'][i]['percent']:5}%" for _, d, _ in D) + f'  {D[0][1]['predictions'][i]['text']}')
+                for i in range(10): print(f'A{i + 1:<3}' + ''.join(f"{d['predictions'][i]['percent']:5}%" for _, d, _ in D) + '  ' + D[0][1]['predictions'][i]['text'])
             return 0 if all(ok for *_, ok in D) else 1
         if a[:1] == ['open'] and len(a) == 2: opening(a[1]); return 0
         while a:
