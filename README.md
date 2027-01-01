@@ -2,6 +2,8 @@
 
 **What does your AI think will happen in 2027?** Ask it once, seal the answer, and open it in a year.
 
+I also checked [what two AIs from 2025 predicted for 2026](2026/README.md): of the 40 predictions that could be judged, 12 came true.
+
 日本語の説明は[下](#日本語)にあります。
 
 ```
